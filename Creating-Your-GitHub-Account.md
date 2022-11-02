@@ -1,0 +1,1 @@
+A GitHub account is required to collaborate in the Repository and Wiki.
