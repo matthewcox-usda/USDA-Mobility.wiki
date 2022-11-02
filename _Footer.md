@@ -4,7 +4,7 @@
 
 - Unauthorized or importer use of this system may result in disciplinary action, as well as civil and criminal penalties.
 
-**By using this information system, you understand and consent to the following:**
+## **By using this information system, you understand and consent to the following:**
 
 - You have no reasonable exception of privacy regarding any communications or data transiting or stored on this information system. At any time, the government may, for any lawful government purpose; monitor, intercept, search and seize any communication or data transiting or stored on this information system.
 
